@@ -18,6 +18,8 @@ sudo bash -c "$(wget -O - https://github.com/wiedehopf/adsb-scripts/raw/master/r
 sudo reboot
 ```
 
+Notes:
+- **rtl-sdr v4 will require driver installation AFTER running this script, otherwise no reception debian/raspbian drivers don't work for the v4**
 - A reboot is only necessary for systems that haven't run rtl-sdr stuff before, you can omit it when updating or if you previously used a different decoder.
 - Don't forget to set your location as described below!
 - Don't forget to set the gain as described below!

@@ -5,7 +5,7 @@ Reboot the computer when the internet can't be reached for at least 5 minutes.
 ### Installation:
 
 ```
-sudo bash -c "$(wget -q -O - raw.githubusercontent.com/wiedehopf/adsb-scripts/master/pingfail-install.sh)"
+sudo bash -c "$(wget -q -O - https://raw.githubusercontent.com/wiedehopf/adsb-scripts/master/pingfail-install.sh)"
 ```
 
 ### Deactivate:

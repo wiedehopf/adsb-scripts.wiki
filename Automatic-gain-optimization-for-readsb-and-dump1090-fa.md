@@ -7,7 +7,7 @@
 - if the percentage of strong signals is greater than 7 percent -> gain is reduced
 - if the percentage of strong signals is less than 0.5 percent -> gain is increased
 - thresholds adjustable in /etc/default/autogain1090
-- no longer works with dump1090-fa except on the piaware image due to changed configuration
+- **no longer works with dump1090-fa except on the piaware image due to changed configuration**
 
 
 ### More info on gain: https://github.com/wiedehopf/adsb-wiki/wiki/Optimizing-gain

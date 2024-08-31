@@ -6,8 +6,6 @@ Compile / install script for https://github.com/wiedehopf/readsb
 - automatically reconfigures fr24feed/rbfeeder so they work with this standalone decoder (if installed)
 - removes other decoders (dump1090-mutability / dump1090-fa .. local skyaware interface won't be available anymore, use /tar1090 which comes with this installation) (only one decoder can use the SDR)
 
-- not for piaware sd-card installs but you can try this: https://github.com/wiedehopf/adsb-wiki/wiki/dump1090-fa-to-readsb-binary-swap
-
 ## Installation
 
 
@@ -19,7 +17,7 @@ sudo reboot
 ```
 
 Notes:
-- **rtl-sdr v4 will require driver installation AFTER running this script, otherwise no reception debian/raspbian drivers don't work for the v4**
+- **rtl-sdr v4 will require driver installation AFTER running this script or using the dpkg -i method, otherwise no reception, debian/raspbian drivers don't work for the v4**
 - A reboot is only necessary for systems that haven't run rtl-sdr stuff before, you can omit it when updating or if you previously used a different decoder.
 - Don't forget to set your location as described below!
 - Don't forget to set the gain as described below!

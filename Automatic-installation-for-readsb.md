@@ -45,7 +45,7 @@ Optionally add other interfaces:
 
 ## Changing gain:
 
-- Automatic adjustment: https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-gain-optimization-for-readsb-and-dump1090-fa
+- Automatic adjustment: `readsb-gain auto` (needs current version / new default)
 - Recommendations for manual adjustment: https://github.com/wiedehopf/adsb-scripts/wiki/Optimizing-gain
 
 Manual Command:

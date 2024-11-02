@@ -1,3 +1,8 @@
+### deprecated
+- This is somewhat deprecated
+- <https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-installation-for-readsb> has its own --gain=auto option now
+- dump1090-fa / piaware sd-card has had an autogain option for some time
+
 ### autogain1090
 
 - only for rtl-sdr/DVB-T USB receiver, not Airspy or Beast receivers

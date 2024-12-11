@@ -17,7 +17,7 @@ sudo reboot
 ```
 
 Notes:
-- **rtl-sdr v4 will require driver installation AFTER running this script or using the dpkg -i method, otherwise no reception, debian/raspbian drivers don't work for the v4** (https://www.rtl-sdr.com/V4/)
+- **rtl-sdr v4 will require extra driver install, otherwise no reception, debian/raspbian drivers don't work for the v4** (https://www.rtl-sdr.com/V4/ -> Alternative Debian Package Installation Method)
 - A reboot is only necessary for systems that haven't run rtl-sdr stuff before, you can omit it when updating or if you previously used a different decoder.
 - Don't forget to set your location as described below!
 - Don't forget to set the gain as described below!

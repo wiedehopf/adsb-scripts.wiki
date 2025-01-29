@@ -1,3 +1,9 @@
+These links / this page is a bit outdated, might be better to check this one out:
+https://github.com/wiedehopf/adsb-wiki/wiki/adsb-receiver-shopping-list
+
+
+
+
 ### Highly recommended combination of LNA + dongle:
 
 - receiver: https://www.amazon.com/NooElec-NESDR-SMArTee-SDR-R820T2-Based/dp/B079C3FHPG

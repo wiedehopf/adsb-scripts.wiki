@@ -94,6 +94,12 @@ readsb --help
 If you have an airspy, just run the airspy-conf script after installing readsb, DON'T add extra connection in readsb the data is fed into readsb by airspy_adsb.
 https://github.com/wiedehopf/airspy-conf#airspy-conf
 
+## Install / Update the binary without changing config
+
+```
+wget -O /tmp/readsb-install.sh https://github.com/wiedehopf/adsb-scripts/raw/master/readsb-install.sh
+sudo bash /tmp/readsb-install.sh binary-only
+```
 
 ## Uninstall
 

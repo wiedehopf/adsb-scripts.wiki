@@ -101,6 +101,12 @@ wget -O /tmp/readsb-install.sh https://github.com/wiedehopf/adsb-scripts/raw/mas
 sudo bash /tmp/readsb-install.sh binary-only
 ```
 
+## Install a specific version
+```
+wget -O /tmp/readsb-install.sh https://github.com/wiedehopf/adsb-scripts/raw/master/readsb-install.sh
+sudo bash /tmp/readsb-install.sh tag=v3.14.1670
+```
+
 ## Uninstall
 
 ```

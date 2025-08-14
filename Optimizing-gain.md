@@ -8,6 +8,9 @@
 ```
 grep -sh /run/{dump1090,dump1090-fa,readsb}/stats.json -e '' | jq '.total.local | ((.accepted | add), .strong_signals, .signal, .noise)' | xargs -n4 echo | awk '{printf "\nPercentage of strong messages: %.3f\nSignal: %.1f\nNoise: %.1f\n", $(2) * 100 / $(1), $(3), $(4)}'
 ```
+
+If your system does not have jq installed, install it (usually with `apt install jq`).
+
 ### Alternatively you can use the percentage given in graphs1090, it's the same percentage
 
 **Percentages from 0.5 to 5 are what you should be aiming for.**
